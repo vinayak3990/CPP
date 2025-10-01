@@ -11,8 +11,9 @@ cout<<"enter second number";
 cin<<b;
 cout<<"addition is:"<<a+b<<endl;
 cout<<"substraction is:"<<a-b<<endl;
-cout<<"multiplication is:"<<a*b<<endl;
+cout<<"multiplication isss:"<<a*b<<endl;
 cout<<"division is:"<<a/b<<endl;
 cout<<"modulus is:"<<a%b<<endl;
 getch();
 }
+
